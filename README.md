@@ -128,7 +128,7 @@ Working prototype (v0.1.0). The local pipeline is tested against real Chromium. 
 
 - Moss routing has only been measured on a small set written by the author. A real Moss 5xx was not observed. [Live run facts](experiments/moss/RUN_FACTS.md).
 - Desktop and mobile apps, screenshot-based observation and multi-user collaboration are not supported.
-- Docker Compose was verified once end to end (2026-11-25). CI has not run on GitHub: the Actions jobs are blocked by an account billing issue.
+- CI on GitHub passed all three jobs (backend, frontend, Docker Compose) on 2026-11-29. The backend job ran 245 tests and skipped 1. The frontend container has not been checked against the backend through a real browser.
 - Prompt-injection detection is best-effort.
 
 ## Repository

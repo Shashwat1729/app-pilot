@@ -18,7 +18,7 @@ python ../scripts/dev.py                         # both servers (add --prod to s
 
 ## Running CI without GitHub Actions
 
-GitHub Actions needs a working billing setup. `bash scripts/ci_local.sh` runs the same three stages as `.github/workflows/ci.yml` in Docker on Linux, macOS or WSL: backend (ruff, mypy, pytest), frontend (lint, format check, tsc, build) and compose (build, health, UI, demo bootstrap). Pass `backend`, `frontend` or `compose` to run one stage. It copies the tracked files to a temp dir and writes `ci-local.log`. A full run needs several GB of free memory.
+GitHub Actions runs `.github/workflows/ci.yml` on every push and pull request. `bash scripts/ci_local.sh` runs the same three stages in Docker on Linux, macOS or WSL: backend (ruff, mypy, pytest), frontend (lint, format check, tsc, build) and compose (build, health, UI, demo bootstrap). Pass `backend`, `frontend` or `compose` to run one stage. It copies the tracked files to a temp dir and writes `ci-local.log`. A full run needs several GB of free memory.
 
 Result on the development machine (2026-11-25, WSL, Docker 29.1.3): backend PASS (ruff, mypy, 106 passed, 1 skipped) and frontend PASS (lint, format check, tsc, build). The compose stage passed on a later run (clean build, health, frontend, demo bootstrap `passed: true`, skill listed) after capping WSL at 5 GB RAM with a swap file on D: (`.wslconfig`), following a corrupt Docker build cache caused by forced daemon stops (the runner now prunes and retries once). With the pure-Python SQLAlchemy below, the full suite also passes on Windows: 107 passed, including the real-browser UI test.
 
