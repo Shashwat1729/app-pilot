@@ -1,0 +1,98 @@
+[
+ {
+  "file": "receipt-01.png",
+  "merchant": "Blue Bottle Cafe",
+  "date": "2026-10-02",
+  "total": 35.68,
+  "category": "Meals",
+  "expected_review": false
+ },
+ {
+  "file": "receipt-02.png",
+  "merchant": "Metro Transit",
+  "date": "2026-09-14",
+  "total": 38.53,
+  "category": "Travel",
+  "expected_review": false
+ },
+ {
+  "file": "receipt-03.png",
+  "merchant": "Office Depot",
+  "date": "2026-07-15",
+  "total": 64.59,
+  "category": "Supplies",
+  "expected_review": false
+ },
+ {
+  "file": "receipt-04.png",
+  "merchant": "Hilton Garden Inn",
+  "date": "2026-10-19",
+  "total": 75.64,
+  "category": "Travel",
+  "expected_review": false
+ },
+ {
+  "file": "receipt-05.png",
+  "merchant": "Corner Pharmacy",
+  "date": "2026-04-16",
+  "total": 43.32,
+  "category": "Other",
+  "expected_review": false
+ },
+ {
+  "file": "receipt-06.png",
+  "merchant": "City Parking",
+  "date": "2026-04-03",
+  "total": 93.67,
+  "category": "Travel",
+  "expected_review": false
+ },
+ {
+  "file": "receipt-07.png",
+  "merchant": "Staples",
+  "date": "2026-07-19",
+  "total": 79.67,
+  "category": "Supplies",
+  "expected_review": false
+ },
+ {
+  "file": "receipt-08.png",
+  "merchant": "Luigi's Trattoria",
+  "date": "2026-06-11",
+  "total": 41.99,
+  "category": "Meals",
+  "expected_review": false
+ },
+ {
+  "file": "receipt-09.png",
+  "merchant": "Shell Station",
+  "date": "2026-05-21",
+  "total": 97.84,
+  "category": "Travel",
+  "expected_review": false
+ },
+ {
+  "file": "receipt-10.png",
+  "merchant": "Daily Grind Coffee",
+  "date": "2026-10-04",
+  "total": 61.57,
+  "category": "Meals",
+  "expected_review": false
+ },
+ {
+  "file": "receipt-11.png",
+  "merchant": "Print & Copy Hub",
+  "date": "2026-08-13",
+  "total": 67.56,
+  "category": "Supplies",
+  "expected_review": false
+ },
+ {
+  "file": "receipt-12.png",
+  "merchant": "Green Leaf Market",
+  "date": "2026-04-03",
+  "total": 113.7,
+  "category": "Other",
+  "expected_review": true
+ }
+]

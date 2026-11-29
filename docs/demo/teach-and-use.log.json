@@ -1,0 +1,84 @@
+{
+  "request": "Process the enquiry for Mei Chen, category Sales, status Resolved, with the note \"Sent pricing deck\"",
+  "teach_seconds": 25.3,
+  "bootstrap": {
+    "apps_created": 0,
+    "skill": "process-enquiry",
+    "version_id": "sv_4f1acbff51234223",
+    "validation": {
+      "passed": true,
+      "unseen_tested": 2,
+      "warnings": [],
+      "results": [
+        {
+          "id": "demonstration_replay",
+          "origin": "demonstration",
+          "passed": true,
+          "detail": "independently verified",
+          "inputs": {
+            "customer_name": "Priya Nair",
+            "category": "Billing",
+            "status": "Resolved",
+            "note": "Called customer and fixed invoice"
+          },
+          "verification": "VERIFIED",
+          "ground_truth_match": true
+        },
+        {
+          "id": "unseen_1",
+          "origin": "generated",
+          "passed": true,
+          "detail": "independently verified",
+          "inputs": {
+            "customer_name": "Daniel Okafor",
+            "category": "Technical",
+            "status": "Pending",
+            "note": "AppPilot validation note 1"
+          },
+          "verification": "VERIFIED",
+          "ground_truth_match": true
+        },
+        {
+          "id": "unseen_2",
+          "origin": "generated",
+          "passed": true,
+          "detail": "independently verified",
+          "inputs": {
+            "customer_name": "Mei Chen",
+            "category": "Sales",
+            "status": "In progress",
+            "note": "AppPilot validation note 2"
+          },
+          "verification": "VERIFIED",
+          "ground_truth_match": true
+        }
+      ],
+      "at": "2026-11-28T04:34:27.583132+00:00"
+    },
+    "activated": true
+  },
+  "server_sessions_filmed_while_teaching": 7,
+  "server_sessions_filmed_while_running": 2,
+  "task": {
+    "state": "COMPLETED",
+    "outputs": {
+      "customer_email": "mei.chen@initech.example",
+      "customer_phone": "+1-555-0102"
+    },
+    "verification": "VERIFIED"
+  },
+  "video_seconds": 70.9,
+  "files": {
+    "teach-and-use.mp4": 0.64,
+    "teach-and-use.gif": 0.82
+  },
+  "assistant_url": "http://127.0.0.1:3000/assistant?task=task_7084aa575ef44f31",
+  "playback_speed": {
+    "teach": 1.0,
+    "skills_ui": 1.0,
+    "assistant_ui": 1.0,
+    "agent": 1.0,
+    "verify": 1.0,
+    "teach-and-use.gif (on top of the clip speeds)": 1.79
+  }
+}

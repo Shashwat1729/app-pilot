@@ -1,0 +1,5 @@
+Status read of the cancelled task from long-task-20261125T190059Z.jsonl (task_ff78f9df73bc423bbc120862d0f0e5d5).
+The poll printed to the console only; this file was written afterwards by copying that output. Read time: 2026-11-25T19:01:37Z.
+Columns: seconds_into_poll status cost_usd error
+
+0 CANCELLED 0.048675 None

@@ -1,0 +1,56 @@
+{
+  "process-enquiry": {
+    "name": "Process customer enquiry",
+    "description": "Update a customer enquiry: set category, status and add a note",
+    "application": "crm",
+    "intent_phrases": [
+      "process the enquiry for a customer",
+      "update customer enquiry status"
+    ]
+  },
+  "add-customer": {
+    "name": "Add new customer",
+    "description": "Create a new customer record with name, email and phone",
+    "application": "crm",
+    "intent_phrases": [
+      "add a new customer",
+      "create customer record"
+    ]
+  },
+  "export-invoices": {
+    "name": "Export invoices",
+    "description": "Export all invoices for a date range as a CSV file",
+    "application": "billing",
+    "intent_phrases": [
+      "export invoices to csv",
+      "download invoice report"
+    ]
+  },
+  "reset-password": {
+    "name": "Reset user password",
+    "description": "Send a password reset email to a user account",
+    "application": "admin",
+    "intent_phrases": [
+      "reset a user's password",
+      "send password reset"
+    ]
+  },
+  "book-meeting-room": {
+    "name": "Book meeting room",
+    "description": "Reserve a meeting room for a date and time slot",
+    "application": "facilities",
+    "intent_phrases": [
+      "book a meeting room",
+      "reserve a conference room"
+    ]
+  },
+  "submit-expense": {
+    "name": "Submit expense report",
+    "description": "Create an expense report with an amount, category and receipt",
+    "application": "finance",
+    "intent_phrases": [
+      "submit an expense",
+      "file expense report"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+- [ ] ruff, mypy, pytest, frontend lint/tsc/build pass locally
+- [ ] No result is faked; skipped tests are skipped, not mocked into passing
+- [ ] CHANGELOG / docs updated; new decisions recorded in docs/DECISIONS.md

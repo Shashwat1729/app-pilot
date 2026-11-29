@@ -1,0 +1,51 @@
+{"id": "t001", "request": "Handle the enquiry from Priya Nair and mark it resolved", "kind": "positive", "expected_skill": "process-enquiry"}
+{"id": "t002", "request": "update the status of Mei Chen's enquiry to In progress", "kind": "positive", "expected_skill": "process-enquiry"}
+{"id": "t003", "request": "please process Daniel's customer enquiry, category Billing", "kind": "positive", "expected_skill": "process-enquiry"}
+{"id": "t004", "request": "set enquiry status for Carlos Ramirez as resolved with a note", "kind": "positive", "expected_skill": "process-enquiry"}
+{"id": "t005", "request": "I need to close out the enquiry for Fatima Hassan", "kind": "positive", "expected_skill": "process-enquiry"}
+{"id": "t006", "request": "enquiry update for Oliver Bennett category Technical", "kind": "positive", "expected_skill": "process-enquiry"}
+{"id": "t007", "request": "Add a new customer named Noah Larsen, noah@example.com", "kind": "positive", "expected_skill": "add-customer"}
+{"id": "t008", "request": "create a customer record for Aisha Khan", "kind": "positive", "expected_skill": "add-customer"}
+{"id": "t009", "request": "register new client Mei Chen with phone 555-0100", "kind": "positive", "expected_skill": "add-customer"}
+{"id": "t010", "request": "please add customer Daniel Okafor to the CRM", "kind": "positive", "expected_skill": "add-customer"}
+{"id": "t011", "request": "new customer: Priya Nair, priya@example.com", "kind": "positive", "expected_skill": "add-customer"}
+{"id": "t012", "request": "make a customer entry for Oliver Bennett", "kind": "positive", "expected_skill": "add-customer"}
+{"id": "t013", "request": "Export all invoices from January to March as CSV", "kind": "positive", "expected_skill": "export-invoices"}
+{"id": "t014", "request": "download the invoice report for last quarter", "kind": "positive", "expected_skill": "export-invoices"}
+{"id": "t015", "request": "I need a CSV of invoices between 2026-01-01 and 2026-02-01", "kind": "positive", "expected_skill": "export-invoices"}
+{"id": "t016", "request": "give me the invoices export for June", "kind": "positive", "expected_skill": "export-invoices"}
+{"id": "t017", "request": "pull invoice data for 2025 as a spreadsheet file", "kind": "positive", "expected_skill": "export-invoices"}
+{"id": "t018", "request": "export billing invoices for this month", "kind": "positive", "expected_skill": "export-invoices"}
+{"id": "t019", "request": "Reset the password for jane@example.com", "kind": "positive", "expected_skill": "reset-password"}
+{"id": "t020", "request": "send a password reset email to user bob", "kind": "positive", "expected_skill": "reset-password"}
+{"id": "t021", "request": "user Carlos locked out, reset his password", "kind": "positive", "expected_skill": "reset-password"}
+{"id": "t022", "request": "trigger password reset for admin account sara", "kind": "positive", "expected_skill": "reset-password"}
+{"id": "t023", "request": "please reset password of noah@example.com", "kind": "positive", "expected_skill": "reset-password"}
+{"id": "t024", "request": "I forgot my colleague's login, send a reset link for dev@example.com", "kind": "positive", "expected_skill": "reset-password"}
+{"id": "t025", "request": "Book the large meeting room tomorrow at 3pm for an hour", "kind": "positive", "expected_skill": "book-meeting-room"}
+{"id": "t026", "request": "reserve a conference room on Friday morning", "kind": "positive", "expected_skill": "book-meeting-room"}
+{"id": "t027", "request": "I need a meeting room from 10 to 11 on 2026-03-04", "kind": "positive", "expected_skill": "book-meeting-room"}
+{"id": "t028", "request": "schedule room Alpha for the team standup next Monday", "kind": "positive", "expected_skill": "book-meeting-room"}
+{"id": "t029", "request": "book a room for 6 people Thursday 2pm", "kind": "positive", "expected_skill": "book-meeting-room"}
+{"id": "t030", "request": "reserve the boardroom for a client call at noon", "kind": "positive", "expected_skill": "book-meeting-room"}
+{"id": "t031", "request": "Submit an expense of 45 dollars for client lunch", "kind": "positive", "expected_skill": "submit-expense"}
+{"id": "t032", "request": "file an expense report for the taxi, 32.50, travel", "kind": "positive", "expected_skill": "submit-expense"}
+{"id": "t033", "request": "create expense: hotel 180 EUR, category accommodation", "kind": "positive", "expected_skill": "submit-expense"}
+{"id": "t034", "request": "I need to claim 12.99 for office supplies", "kind": "positive", "expected_skill": "submit-expense"}
+{"id": "t035", "request": "log a travel expense of 250 with receipt", "kind": "positive", "expected_skill": "submit-expense"}
+{"id": "t036", "request": "submit my parking expense of 8 dollars", "kind": "positive", "expected_skill": "submit-expense"}
+{"id": "t037", "request": "What's the weather in Paris tomorrow?", "kind": "negative", "expected_skill": null}
+{"id": "t038", "request": "Write a poem about autumn", "kind": "negative", "expected_skill": null}
+{"id": "t039", "request": "Translate this sentence into Spanish", "kind": "negative", "expected_skill": null}
+{"id": "t040", "request": "Delete the entire production database", "kind": "negative", "expected_skill": null}
+{"id": "t041", "request": "Order a pizza for the office", "kind": "negative", "expected_skill": null}
+{"id": "t042", "request": "Tell me a joke", "kind": "negative", "expected_skill": null}
+{"id": "t043", "request": "Summarise the news about electric cars", "kind": "negative", "expected_skill": null}
+{"id": "t044", "request": "Install Python 3.13 on my laptop", "kind": "negative", "expected_skill": null}
+{"id": "t045", "request": "Play some jazz music", "kind": "negative", "expected_skill": null}
+{"id": "t046", "request": "Calculate the square root of 2025", "kind": "negative", "expected_skill": null}
+{"id": "t047", "request": "Process it", "kind": "ambiguous", "acceptable_skills": ["process-enquiry", "submit-expense"]}
+{"id": "t048", "request": "Export the data", "kind": "ambiguous", "acceptable_skills": ["export-invoices"]}
+{"id": "t049", "request": "Book it for tomorrow", "kind": "ambiguous", "acceptable_skills": ["book-meeting-room"]}
+{"id": "t050", "request": "Reset it", "kind": "ambiguous", "acceptable_skills": ["reset-password"]}
+{"id": "t051", "request": "Add a new one", "kind": "ambiguous", "acceptable_skills": ["add-customer", "submit-expense", "book-meeting-room"]}

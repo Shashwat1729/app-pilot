@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/
+*.sqlite
+node_modules/
+.next/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+frontend/next-env.d.ts
+.env.*
+!.env.example
+*.key
+.signing.key
+experiments/moss/chrome-profile/
+ci-local.log
+experiments/*/results/video-*/
+
+# Local only
+experiments/moss/one-pager.*
+scripts/render_one_pager.py
+
+# Local only
+docs/design/
+docs/research/
+docs/ROADMAP.md
+docs/PROGRESS.md
+docs/RELEASE_CHECKLIST.md
+CLAUDE.md
+.claude/

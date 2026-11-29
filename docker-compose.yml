@@ -1,0 +1,24 @@
+# Verified end to end once (build, up, health, demo bootstrap inside the container); also covered by the `compose` job in .github/workflows/ci.yml.
+services:
+  backend:
+    build: ./backend
+    env_file:
+      - path: .env
+        required: false  # optional: defaults work without credentials
+    environment:
+      DATABASE_URL: sqlite+aiosqlite:////app/data/apppilot.db
+      DATA_DIR: /app/data
+      PUBLIC_BASE_URL: http://backend:8000
+      BROWSER_HEADLESS: "true"
+    volumes: ["appilot-data:/app/data"]
+    ports: ["127.0.0.1:8000:8000"]
+    shm_size: "1gb"
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_URL: http://127.0.0.1:8000
+    depends_on: [backend]
+    ports: ["127.0.0.1:3000:3000"]
+volumes:
+  appilot-data:

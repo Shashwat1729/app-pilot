@@ -1,0 +1,282 @@
+{
+ "n": 12,
+ "seconds_total": 25.6,
+ "engine": "rapidocr-onnxruntime",
+ "merchant_exact": 12,
+ "merchant_norm": 12,
+ "date": 11,
+ "total": 12,
+ "category": 12,
+ "review_correct": 11,
+ "all_fields_auto": 10,
+ "rows": [
+  {
+   "file": "receipt-01.png",
+   "merchant": [
+    "Blue Bottle Cafe",
+    "Blue Bottle Cafe"
+   ],
+   "date": [
+    "2026-10-02",
+    "2026-10-02"
+   ],
+   "total": [
+    35.68,
+    35.68
+   ],
+   "category": [
+    "Meals",
+    "Meals"
+   ],
+   "needs_review": false,
+   "expected_review": false,
+   "reasons": []
+  },
+  {
+   "file": "receipt-02.png",
+   "merchant": [
+    "Metro Transit",
+    "Metro Transit"
+   ],
+   "date": [
+    "2026-09-14",
+    "2026-09-14"
+   ],
+   "total": [
+    38.53,
+    38.53
+   ],
+   "category": [
+    "Travel",
+    "Travel"
+   ],
+   "needs_review": false,
+   "expected_review": false,
+   "reasons": []
+  },
+  {
+   "file": "receipt-03.png",
+   "merchant": [
+    "Office Depot",
+    "Office Depot"
+   ],
+   "date": [
+    "2026-07-15",
+    "2026-07-15"
+   ],
+   "total": [
+    64.59,
+    64.59
+   ],
+   "category": [
+    "Supplies",
+    "Supplies"
+   ],
+   "needs_review": false,
+   "expected_review": false,
+   "reasons": []
+  },
+  {
+   "file": "receipt-04.png",
+   "merchant": [
+    "Hilton Garden Inn",
+    "Hilton Garden Inn"
+   ],
+   "date": [
+    "2026-10-19",
+    "2026-10-19"
+   ],
+   "total": [
+    75.64,
+    75.64
+   ],
+   "category": [
+    "Travel",
+    "Travel"
+   ],
+   "needs_review": false,
+   "expected_review": false,
+   "reasons": []
+  },
+  {
+   "file": "receipt-05.png",
+   "merchant": [
+    "Corner Pharmacy",
+    "Corner Pharmacy"
+   ],
+   "date": [
+    "2026-04-16",
+    "2026-04-16"
+   ],
+   "total": [
+    43.32,
+    43.32
+   ],
+   "category": [
+    "Other",
+    "Other"
+   ],
+   "needs_review": false,
+   "expected_review": false,
+   "reasons": []
+  },
+  {
+   "file": "receipt-06.png",
+   "merchant": [
+    "City Parking",
+    "City Parking"
+   ],
+   "date": [
+    "2026-04-03",
+    "2026-04-03"
+   ],
+   "total": [
+    93.67,
+    93.67
+   ],
+   "category": [
+    "Travel",
+    "Travel"
+   ],
+   "needs_review": false,
+   "expected_review": false,
+   "reasons": []
+  },
+  {
+   "file": "receipt-07.png",
+   "merchant": [
+    "Staples",
+    "Staples"
+   ],
+   "date": [
+    "2026-07-19",
+    "2026-07-19"
+   ],
+   "total": [
+    79.67,
+    79.67
+   ],
+   "category": [
+    "Supplies",
+    "Supplies"
+   ],
+   "needs_review": false,
+   "expected_review": false,
+   "reasons": []
+  },
+  {
+   "file": "receipt-08.png",
+   "merchant": [
+    "Luigi's Trattoria",
+    "Luigi's Trattoria"
+   ],
+   "date": [
+    "2026-06-11",
+    "2026-06-11"
+   ],
+   "total": [
+    41.99,
+    41.99
+   ],
+   "category": [
+    "Meals",
+    "Meals"
+   ],
+   "needs_review": false,
+   "expected_review": false,
+   "reasons": []
+  },
+  {
+   "file": "receipt-09.png",
+   "merchant": [
+    "Shell Station",
+    "Shell Station"
+   ],
+   "date": [
+    "2026-05-21",
+    "2026-05-21"
+   ],
+   "total": [
+    97.84,
+    97.84
+   ],
+   "category": [
+    "Travel",
+    "Travel"
+   ],
+   "needs_review": false,
+   "expected_review": false,
+   "reasons": []
+  },
+  {
+   "file": "receipt-10.png",
+   "merchant": [
+    "Daily Grind Coffee",
+    "Daily Grind Coffee"
+   ],
+   "date": [
+    "2026-10-04",
+    "2026-10-04"
+   ],
+   "total": [
+    61.57,
+    61.57
+   ],
+   "category": [
+    "Meals",
+    "Meals"
+   ],
+   "needs_review": true,
+   "expected_review": false,
+   "reasons": [
+    "low OCR confidence on date (0.61 < 0.80)"
+   ]
+  },
+  {
+   "file": "receipt-11.png",
+   "merchant": [
+    "Print & Copy Hub",
+    "Print & Copy Hub"
+   ],
+   "date": [
+    "2026-08-13",
+    "2026-08-13"
+   ],
+   "total": [
+    67.56,
+    67.56
+   ],
+   "category": [
+    "Supplies",
+    "Supplies"
+   ],
+   "needs_review": false,
+   "expected_review": false,
+   "reasons": []
+  },
+  {
+   "file": "receipt-12.png",
+   "merchant": [
+    "Green Leaf Market",
+    "Green Leaf Market"
+   ],
+   "date": [
+    null,
+    "2026-04-03"
+   ],
+   "total": [
+    113.7,
+    113.7
+   ],
+   "category": [
+    "Other",
+    "Other"
+   ],
+   "needs_review": true,
+   "expected_review": true,
+   "reasons": [
+    "ambiguous numeric date '03/04/2026' (day/month order unknown)"
+   ]
+  }
+ ]
+}

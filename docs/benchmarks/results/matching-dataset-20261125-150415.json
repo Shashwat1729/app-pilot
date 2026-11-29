@@ -1,0 +1,37 @@
+{
+  "benchmark": "skill-matching-dataset",
+  "synthetic_authored_dataset": true,
+  "matching": "lexical (BM25+trigram), no embedder",
+  "positives": 36,
+  "top1_accuracy": 0.944,
+  "mrr": 0.958,
+  "negatives": 10,
+  "negative_rejection": 0.9,
+  "ambiguous": 5,
+  "ambiguous_top_acceptable": 1.0,
+  "failures": [
+    {
+      "id": "t012",
+      "request": "make a customer entry for Oliver Bennett",
+      "expected": "add-customer",
+      "got": [
+        "process-enquiry",
+        "add-customer"
+      ]
+    },
+    {
+      "id": "t034",
+      "request": "I need to claim 12.99 for office supplies",
+      "expected": "submit-expense",
+      "got": []
+    },
+    {
+      "id": "t037",
+      "request": "What's the weather in Paris tomorrow?",
+      "expected": null,
+      "got": [
+        "reset-password"
+      ]
+    }
+  ]
+}

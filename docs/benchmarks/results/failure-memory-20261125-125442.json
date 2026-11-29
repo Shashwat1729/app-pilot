@@ -1,0 +1,14 @@
+{
+  "benchmark": "failure-memory-ranking",
+  "synthetic": true,
+  "requests": 64,
+  "prefers_non_failing_skill": {
+    "with_failure_memory": 64,
+    "without_failure_memory": 0
+  },
+  "rate": {
+    "with_failure_memory": 1.0,
+    "without_failure_memory": 0.0
+  },
+  "note": "Equal run/verified counts; only the recorded-failure penalty differs. Without memory the choice is a tie broken by order."
+}

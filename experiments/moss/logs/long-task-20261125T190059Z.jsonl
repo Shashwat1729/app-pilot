@@ -1,0 +1,11 @@
+{"ts": "2026-11-25T19:01:01.622+00:00", "op": "created", "label": "A_complete", "task_id": "task_77716d0d16bb4572b43432988050571b", "status": "QUEUED"}
+{"ts": "2026-11-25T19:01:02.851+00:00", "op": "status", "label": "A_complete", "status": "RUNNING", "elapsed_s": 1.2}
+{"ts": "2026-11-25T19:01:17.724+00:00", "op": "status", "label": "A_complete", "status": "SUCCEEDED", "elapsed_s": 16.1}
+{"ts": "2026-11-25T19:01:17.724+00:00", "op": "result", "label": "A_complete", "status": "SUCCEEDED", "outputs": "{'output_text': 'The link on [example.com](https://example.com/) is labeled \u201cLearn more,\u201d not \u201cMore information,\u201d and points to `https://iana.org/help/example-domains`.\\n\\nI stopped without following it because it leaves the permitted site. I therefore cannot report the destination\u2019s heading or first sentence.'}", "cost": {"amount": 0.04654, "currency": "USD", "units": {"model_calls": 4.0, "input_tokens": 30022.0, "output_tokens": 374.0, "steps": 3.0, "browser_seconds": 15.0}, "source": "moss"}, "error": null, "elapsed_s": 16.1}
+{"ts": "2026-11-25T19:01:18.246+00:00", "op": "created", "label": "B_cancel_midrun", "task_id": "task_ff78f9df73bc423bbc120862d0f0e5d5", "status": "QUEUED"}
+{"ts": "2026-11-25T19:01:18.575+00:00", "op": "status", "label": "B_cancel_midrun", "status": "RUNNING", "elapsed_s": 0.3}
+{"ts": "2026-11-25T19:01:25.589+00:00", "op": "cancel_midrun", "result_status": "RUNNING", "elapsed_s": 7.3}
+{"ts": "2026-11-25T19:01:29.937+00:00", "op": "result", "label": "B_cancel_midrun", "status": "RUNNING", "outputs": "{}", "cost": {"amount": 0.0, "currency": "USD", "units": {"model_calls": 0.0, "input_tokens": 0.0, "output_tokens": 0.0, "steps": 0.0, "browser_seconds": 2.0}, "source": "moss"}, "error": null, "elapsed_s": 11.7}
+{"ts": "2026-11-25T19:01:30.257+00:00", "op": "cancel_on_exit", "task_id": "task_ff78f9df73bc423bbc120862d0f0e5d5"}
+{"ts": "2026-11-25T19:01:30.257+00:00", "op": "summary", "reported_spend_usd": 0.04654, "http_calls": 13, "statuses": [200, 202]}
+{"ts": "2026-11-25T19:01:30.268+00:00", "op": "redaction_check", "contains_key": false, "contains_project_id": false}

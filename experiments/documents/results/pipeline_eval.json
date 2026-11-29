@@ -1,0 +1,58 @@
+{
+ "teach": {
+  "seconds": 3.8,
+  "activated": true,
+  "unseen_tested": 2
+ },
+ "engine": "rapidocr-onnxruntime",
+ "sets": [
+  {
+   "set": "dev (12, parser tuned on these)",
+   "receipts": 12,
+   "seconds_first_pass": 72.5,
+   "submitted": 10,
+   "submitted_correct": 10,
+   "submitted_wrong": 0,
+   "parked_for_review": 2,
+   "review_expected": 1,
+   "expected_review_parked": 1,
+   "unexpected_review": [
+    {
+     "source": "receipt-10.png",
+     "result": "NEEDS_REVIEW",
+     "reasons": [
+      "low OCR confidence on date (0.61 < 0.80)"
+     ]
+    }
+   ],
+   "failed_runs": [],
+   "second_pass_new_submissions": 0,
+   "rephotographed_duplicate_parked": true,
+   "wrong_details": []
+  },
+  {
+   "set": "heldout (24, new seed)",
+   "receipts": 24,
+   "seconds_first_pass": 127.3,
+   "submitted": 22,
+   "submitted_correct": 22,
+   "submitted_wrong": 0,
+   "parked_for_review": 2,
+   "review_expected": 1,
+   "expected_review_parked": 1,
+   "unexpected_review": [
+    {
+     "source": "receipt-04.png",
+     "result": "NEEDS_REVIEW",
+     "reasons": [
+      "no date found"
+     ]
+    }
+   ],
+   "failed_runs": [],
+   "second_pass_new_submissions": 0,
+   "rephotographed_duplicate_parked": true,
+   "wrong_details": []
+  }
+ ]
+}

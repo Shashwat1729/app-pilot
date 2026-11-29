@@ -1,0 +1,82 @@
+{
+  "note": "Three live requests with MOSS_ROUTING_ENABLED=true, shown as they happened. Measured results: experiments/routing/RESULTS.md",
+  "requests": [
+    {
+      "request": "Mei Chen asked about pricing: file it under Sales, mark it Resolved and note \"Sent pricing deck\"",
+      "state": "COMPLETED",
+      "verified": true,
+      "router": {
+        "used": true,
+        "provider": "moss",
+        "skill": "process-enquiry",
+        "args": [
+          "category",
+          "customer_name",
+          "note",
+          "status"
+        ],
+        "rejected_args": [],
+        "reason": "tool_call",
+        "model": "anthropic/claude-haiku-5.5",
+        "latency_ms": 5338,
+        "input_tokens": 1031,
+        "output_tokens": 133,
+        "estimated_cost_usd": 0.00019537,
+        "request_id": "e94a4a051dff4f4ca228d952adf4b7be"
+      },
+      "missing_inputs": []
+    },
+    {
+      "request": "I paid 27.40 at City Cab Company on 2026-10-02, claim it as Travel",
+      "state": "COMPLETED",
+      "verified": true,
+      "router": {
+        "used": true,
+        "provider": "moss",
+        "skill": "submit-expense",
+        "args": [
+          "amount",
+          "category",
+          "date",
+          "merchant"
+        ],
+        "rejected_args": [],
+        "reason": "tool_call",
+        "model": "anthropic/claude-haiku-5.5",
+        "latency_ms": 2171,
+        "input_tokens": 1023,
+        "output_tokens": 174,
+        "estimated_cost_usd": 0.00010954,
+        "request_id": "07e1d4bdd8b145bf9436db2b9dead530"
+      },
+      "missing_inputs": []
+    },
+    {
+      "request": "Delete the enquiry from Mei Chen",
+      "state": "FAILED",
+      "verified": false,
+      "router": {
+        "used": true,
+        "provider": "moss",
+        "skill": null,
+        "args": [],
+        "rejected_args": [],
+        "reason": "model_called_no_tool",
+        "model": "anthropic/claude-haiku-5.5",
+        "latency_ms": 803,
+        "input_tokens": 1007,
+        "output_tokens": 5,
+        "estimated_cost_usd": 2.303e-05,
+        "request_id": "22797bd2800c4becb4155a289983f71e"
+      },
+      "missing_inputs": []
+    }
+  ],
+  "video_seconds": 71.0,
+  "playback_speed": {
+    "route1": 1.71,
+    "route2": 1.34,
+    "route3": 1.0,
+    "moss-routing.gif (on top of the clip speeds)": 2.69
+  }
+}

@@ -1,0 +1,178 @@
+{
+ "n": 20,
+ "rules_only_correct": 5,
+ "rules_plus_moss_correct": 19,
+ "moss_http_calls": 20,
+ "wrong": [
+  {
+   "merchant": "BuildRight Hardware",
+   "truth": "Supplies",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Other",
+   "final": "Other"
+  }
+ ],
+ "rows": [
+  {
+   "merchant": "Sakura Sushi House",
+   "truth": "Meals",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Meals",
+   "final": "Meals"
+  },
+  {
+   "merchant": "Greyhound Bus Lines",
+   "truth": "Travel",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Travel",
+   "final": "Travel"
+  },
+  {
+   "merchant": "Craft Corner Art Supplies",
+   "truth": "Supplies",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Supplies",
+   "final": "Supplies"
+  },
+  {
+   "merchant": "Taco Libre",
+   "truth": "Meals",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Meals",
+   "final": "Meals"
+  },
+  {
+   "merchant": "Avis Car Rental",
+   "truth": "Travel",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Travel",
+   "final": "Travel"
+  },
+  {
+   "merchant": "BuildRight Hardware",
+   "truth": "Supplies",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Other",
+   "final": "Other"
+  },
+  {
+   "merchant": "Joe's Burger Shack",
+   "truth": "Meals",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Meals",
+   "final": "Meals"
+  },
+  {
+   "merchant": "Delta Air",
+   "truth": "Travel",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Travel",
+   "final": "Travel"
+  },
+  {
+   "merchant": "Sweet Crumbs Patisserie",
+   "truth": "Meals",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Meals",
+   "final": "Meals"
+  },
+  {
+   "merchant": "Amtrak",
+   "truth": "Travel",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Travel",
+   "final": "Travel"
+  },
+  {
+   "merchant": "Walgreens",
+   "truth": "Other",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Other",
+   "final": "Other"
+  },
+  {
+   "merchant": "Dr. Patel Dental Clinic",
+   "truth": "Other",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Other",
+   "final": "Other"
+  },
+  {
+   "merchant": "Netflix",
+   "truth": "Other",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Other",
+   "final": "Other"
+  },
+  {
+   "merchant": "Chipotle Mexican Kitchen",
+   "truth": "Meals",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Meals",
+   "final": "Meals"
+  },
+  {
+   "merchant": "Zipcar",
+   "truth": "Travel",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Travel",
+   "final": "Travel"
+  },
+  {
+   "merchant": "Blue Lagoon Spa",
+   "truth": "Other",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Other",
+   "final": "Other"
+  },
+  {
+   "merchant": "Pho 79 Noodle House",
+   "truth": "Meals",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Meals",
+   "final": "Meals"
+  },
+  {
+   "merchant": "PaperPlus Stationers",
+   "truth": "Supplies",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Supplies",
+   "final": "Supplies"
+  },
+  {
+   "merchant": "Lufthansa",
+   "truth": "Travel",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Travel",
+   "final": "Travel"
+  },
+  {
+   "merchant": "Kumon Learning Centre",
+   "truth": "Other",
+   "rules": "Other",
+   "rules_confidence": 0.4,
+   "moss": "Other",
+   "final": "Other"
+  }
+ ]
+}

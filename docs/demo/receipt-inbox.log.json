@@ -1,0 +1,116 @@
+{
+  "unknown_merchant_receipts_generated": 7,
+  "unknown_merchant_receipts_used": [
+    "receipt-03.png",
+    "receipt-05.png"
+  ],
+  "note": "2 of 7 generated receipts with new merchants were used: the first ones OCR read without a review flag. The keyword rules can still classify some of them; category_source says who chose each category.",
+  "teach_seconds": 12.3,
+  "teach_validated_unseen": 2,
+  "first_run": [
+    {
+      "source": "known-01.png",
+      "result": "SUBMITTED",
+      "state": "COMPLETED",
+      "inputs": {
+        "merchant": "Blue Bottle Cafe",
+        "date": "2026-10-02",
+        "amount": "35.68",
+        "category": "Meals"
+      },
+      "category_source": "rule"
+    },
+    {
+      "source": "known-02.png",
+      "result": "SUBMITTED",
+      "state": "COMPLETED",
+      "inputs": {
+        "merchant": "Metro Transit",
+        "date": "2026-09-14",
+        "amount": "38.53",
+        "category": "Travel"
+      },
+      "category_source": "rule"
+    },
+    {
+      "source": "known-12.png",
+      "result": "NEEDS_REVIEW",
+      "reasons": [
+        "ambiguous numeric date '03/04/2026' (day/month order unknown)"
+      ]
+    },
+    {
+      "source": "new-merchant-1.png",
+      "result": "SUBMITTED",
+      "state": "COMPLETED",
+      "inputs": {
+        "merchant": "Craft Corner Art Supplies",
+        "date": "2026-07-20",
+        "amount": "45.36",
+        "category": "Supplies"
+      },
+      "category_source": "moss"
+    },
+    {
+      "source": "new-merchant-2.png",
+      "result": "SUBMITTED",
+      "state": "COMPLETED",
+      "inputs": {
+        "merchant": "Avis Car Rental",
+        "date": "2026-03-22",
+        "amount": "65.01",
+        "category": "Travel"
+      },
+      "category_source": "rule"
+    }
+  ],
+  "second_run_results": [
+    "SKIPPED_ALREADY_SUBMITTED",
+    "SKIPPED_ALREADY_SUBMITTED",
+    "NEEDS_REVIEW",
+    "SKIPPED_ALREADY_SUBMITTED",
+    "SKIPPED_ALREADY_SUBMITTED"
+  ],
+  "moss_calls": 1,
+  "oracle_claims": [
+    {
+      "id": 5001,
+      "merchant": "Blue Bottle Cafe",
+      "date": "2026-10-02",
+      "amount": 35.68,
+      "category": "Meals",
+      "note": ""
+    },
+    {
+      "id": 5002,
+      "merchant": "Metro Transit",
+      "date": "2026-09-14",
+      "amount": 38.53,
+      "category": "Travel",
+      "note": ""
+    },
+    {
+      "id": 5003,
+      "merchant": "Craft Corner Art Supplies",
+      "date": "2026-07-20",
+      "amount": 45.36,
+      "category": "Supplies",
+      "note": ""
+    },
+    {
+      "id": 5004,
+      "merchant": "Avis Car Rental",
+      "date": "2026-03-22",
+      "amount": 65.01,
+      "category": "Travel",
+      "note": ""
+    }
+  ],
+  "video_seconds": 70.8,
+  "playback_speed": {
+    "teach": 1.0,
+    "run1": 1.0,
+    "claims": 1.0,
+    "receipt-inbox.gif (on top of the clip speeds)": 1.0
+  }
+}

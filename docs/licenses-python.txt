@@ -1,0 +1,54 @@
+aiosqlite	MIT License
+alembic	MIT
+annotated-doc	MIT
+annotated-types	MIT
+anyio	MIT
+apppilot	MIT
+ast_serialize	MIT
+certifi	Mozilla Public License 2.0 (MPL 2.0)
+cffi	MIT-0
+click	BSD-3-Clause
+colorama	BSD License
+cryptography	Apache-2.0 OR BSD-3-Clause
+fastapi	MIT
+greenlet	MIT AND PSF-2.0
+h11	MIT License
+httpcore	BSD-3-Clause
+httptools	MIT
+httpx	BSD License
+idna	BSD-3-Clause
+iniconfig	MIT
+Jinja2	BSD License
+librt	MIT
+Mako	MIT
+MarkupSafe	BSD-3-Clause
+mypy	MIT
+mypy_extensions	MIT
+opentelemetry-api	Apache-2.0
+packaging	Apache-2.0 OR BSD-2-Clause
+pathspec	Mozilla Public License 2.0 (MPL 2.0)
+playwright	Apache-2.0
+pluggy	MIT License
+pycparser	BSD-3-Clause
+pydantic	MIT
+pydantic-settings	MIT
+pydantic_core	MIT
+Pygments	BSD-2-Clause
+pytest	MIT
+pytest-asyncio	Apache-2.0
+pytest-timeout	DFSG approved; MIT License
+python-dotenv	BSD-3-Clause
+python-multipart	Apache-2.0
+PyYAML	MIT License
+ruff	MIT
+SQLAlchemy	MIT
+starlette	BSD-3-Clause
+structlog	MIT OR Apache-2.0
+types-PyYAML	Apache-2.0
+typing-inspection	MIT
+typing_extensions	PSF-2.0
+uvicorn	BSD-3-Clause
+watchfiles	MIT License
+websockets	BSD-3-Clause
+
+SUMMARY {'MIT License': 5, 'MIT': 20, 'Mozilla Public License 2.0 (MPL 2.0)': 2, 'MIT-0': 1, 'BSD-3-Clause': 9, 'BSD License': 3, 'Apache-2.0 OR BSD-3-Clause': 1, 'MIT AND PSF-2.0': 1, 'Apache-2.0': 5, 'Apache-2.0 OR BSD-2-Clause': 1, 'BSD-2-Clause': 1, 'DFSG approved; MIT License': 1, 'MIT OR Apache-2.0': 1, 'PSF-2.0': 1}

@@ -1,0 +1,65 @@
+{
+  "benchmark": "demo-crm-reuse",
+  "n": 7,
+  "date": "20261125-125121",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.13",
+  "condition": "learned skill reused on unseen inputs (no failure memory, no adaptation); from-scratch/LLM conditions not run (need a model provider)",
+  "teach_seconds": 3.57,
+  "validation_passed": true,
+  "verified_and_oracle_correct": 7,
+  "false_success": 0,
+  "durations_ms": [
+    2536,
+    2108,
+    2192,
+    2283,
+    2236,
+    1855,
+    2370
+  ],
+  "rows": [
+    {
+      "state": "COMPLETED",
+      "verified": true,
+      "oracle_ok": true,
+      "duration_ms": 2536
+    },
+    {
+      "state": "COMPLETED",
+      "verified": true,
+      "oracle_ok": true,
+      "duration_ms": 2108
+    },
+    {
+      "state": "COMPLETED",
+      "verified": true,
+      "oracle_ok": true,
+      "duration_ms": 2192
+    },
+    {
+      "state": "COMPLETED",
+      "verified": true,
+      "oracle_ok": true,
+      "duration_ms": 2283
+    },
+    {
+      "state": "COMPLETED",
+      "verified": true,
+      "oracle_ok": true,
+      "duration_ms": 2236
+    },
+    {
+      "state": "COMPLETED",
+      "verified": true,
+      "oracle_ok": true,
+      "duration_ms": 1855
+    },
+    {
+      "state": "COMPLETED",
+      "verified": true,
+      "oracle_ok": true,
+      "duration_ms": 2370
+    }
+  ]
+}
