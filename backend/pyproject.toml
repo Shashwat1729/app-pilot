@@ -68,5 +68,5 @@ strict = true
 plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
-module = ["rapidocr_onnxruntime", "rapidocr_onnxruntime.*"]
+module = ["rapidocr_onnxruntime", "rapidocr_onnxruntime.*", "numpy", "numpy.*", "PIL", "PIL.*"]  # installed only with the ocr extra
 ignore_missing_imports = true
